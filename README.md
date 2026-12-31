@@ -24,6 +24,15 @@ Detects whether two-wheeler riders are wearing helmets in recorded road videos, 
 
 Overall mAP50-95 is 0.464. The model is weaker at finding riders without helmets, which had fewer training examples (1,620 boxes against 2,660).
 
+## Road video test
+On one 694-frame clip, 39 of 40 "With Helmet" frames were correct, but none of the 6 "Without Helmet" frames showed a motorcyclist without a helmet. Many visible riders were also missed.
+
+## More details
+- [Full results](docs/results.md)
+- [Project report (PDF)](report/Helmet_Detection_Report.pdf)
+- [Slides (PowerPoint)](slides/Helmet_Detection_Slides.pptx)
+- [Dataset details](data/manifests/datasets.md)
+
 ## Why there are two versions
 My first model scored about 0.95 on a different dataset with 13 classes, but on road video it labelled a white car as a helmet. This version uses two clear classes and checks for a motorcycle first. The scores can't be compared directly, because the test images are different.
 
