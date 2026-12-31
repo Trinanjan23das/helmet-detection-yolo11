@@ -17,3 +17,7 @@ Overall mAP50-95: 0.464
 
 ## Road video test
 On one 694-frame daytime clip, 6 frames were flagged as having a rider without a helmet. These have not been checked by hand, so this is a demonstration, not an accuracy score.
+
+
+## Confusion matrix (validation images)
+![Confusion matrix](confusion_matrix.svg)
